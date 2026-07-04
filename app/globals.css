@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --navy: #082B5B;
+  --gold: #C9A227;
+}
+
+* { scroll-behavior: smooth; }
+
+html { -webkit-font-smoothing: antialiased; }
+
+body {
+  color: #2b2f36;
+  background: #ffffff;
+  font-feature-settings: "kern";
+}
+
+@layer components {
+  .container-x { @apply mx-auto w-full max-w-7xl px-5 sm:px-8; }
+
+  .eyebrow {
+    @apply inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-gold;
+  }
+
+  .section-title {
+    @apply font-display text-3xl font-bold leading-tight text-navy sm:text-4xl md:text-[2.75rem];
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-md px-6 py-3 text-sm font-semibold transition-all duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2;
+  }
+  .btn-gold {
+    @apply btn relative overflow-hidden bg-gold-gradient text-navy shadow-gold hover:brightness-105 focus-visible:outline-gold;
+  }
+  .btn-navy {
+    @apply btn bg-navy text-white hover:bg-navy-light focus-visible:outline-navy;
+  }
+  .btn-outline {
+    @apply btn border border-navy/20 bg-white text-navy hover:border-navy hover:bg-navy hover:text-white focus-visible:outline-navy;
+  }
+  .btn-ghost-light {
+    @apply btn border border-white/40 text-white hover:bg-white hover:text-navy focus-visible:outline-white;
+  }
+
+  .card {
+    @apply rounded-xl border border-black/5 bg-cardbg shadow-premium transition-all duration-300;
+  }
+
+  .shimmer-line {
+    @apply pointer-events-none absolute inset-0 -translate-x-full;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.55), transparent);
+  }
+}
+
+/* Utility for reduced motion safety */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
