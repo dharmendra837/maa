@@ -38,7 +38,7 @@ export default function About() {
               />
             </div>
             <div className="absolute -bottom-6 -right-4 hidden rounded-xl bg-navy px-6 py-5 text-white shadow-premium-lg sm:block">
-              <p className="font-display text-3xl font-bold text-gold-light">Bettiah</p>
+              <p className="font-display text-3xl font-bold text-gold-light">Lauriya</p>
               <p className="text-xs uppercase tracking-widest text-white/70">West Champaran, Bihar</p>
             </div>
           </div>
