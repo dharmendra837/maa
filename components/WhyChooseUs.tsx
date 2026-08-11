@@ -4,6 +4,7 @@ import { ICONS } from "@/lib/icons";
 import { WHY_CHOOSE_US } from "@/data/constants";
 
 export default function WhyChooseUs() {
+  
   return (
     <section className="bg-navy-gradient py-20 text-white md:py-28">
       <div className="container-x">
