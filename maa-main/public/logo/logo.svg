@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56" role="img" aria-label="Maa Kamakhya Trader's">
+  <rect width="56" height="56" rx="8" fill="#082B5B"/>
+  <path d="M28 8 L46 15 V27 C46 39 38 46 28 49 C18 46 10 39 10 27 V15 Z" fill="none" stroke="#C9A227" stroke-width="2"/>
+  <text x="28" y="34" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="700" fill="#ffffff">MKT</text>
+</svg>
