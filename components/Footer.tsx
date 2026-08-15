@@ -12,7 +12,7 @@ export default function Footer() {
         <div>
           <div className="flex items-center gap-3">
             <Image src="/logo/logo.svg" alt="" width={44} height={44} className="h-11 w-11" />
-            <span className="font-display text-lg font-bold text-white">Maa Kamakhya Trader&apos;s</span>
+            <span className="font-display text-lg font-bold text-white"> M/S Maa Kamakhya Trader&apos;s</span>
           </div>
           <p className="mt-4 text-sm leading-relaxed">
             Government empanelled civil contractor delivering repair, renovation, maintenance and

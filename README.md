@@ -39,7 +39,7 @@ lazy loading, responsive sizes).
 
 The form posts to **FormSubmit** (`formsubmit.co/<email>`), which needs no backend.
 On the first real submission FormSubmit emails a one-time activation link to
-`msmaakamakhayatraders@gmail.com` — click it once to start receiving enquiries.
+`msmaakamakhyatraders@gmail.com` — click it once to start receiving enquiries.
 
 ## SEO
 

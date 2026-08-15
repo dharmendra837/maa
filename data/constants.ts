@@ -5,7 +5,7 @@ export const COMPANY = {
   services: "Repair • Renovation • Maintenance • Civil Construction • Tiles Installation",
   phone: "+91 6206311482",
   phoneRaw: "916206311482",
-  email: "msmaakamakhayatraders@gmail.com",
+  email: "msmaakamakhyatraders@gmail.com",
   address: {
     line1: "Sagar Pokhara, Ujjain Tola",
     line2: "Ward No. 23, Bettiah",
