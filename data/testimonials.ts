@@ -7,7 +7,7 @@ export const TESTIMONIALS: Testimonial[] = [
     quote: "Repair and renovation work was carried out neatly and the classrooms are ready for students well ahead of the term.",
   },
   {
-    name: "Project Engineer",
+    name: "Junior Engineer",
     role: "BSEIDC — West Champaran",
     quote: "Work quality and measurement records were maintained properly, with timely progress at every stage.",
   },

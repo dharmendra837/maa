@@ -60,7 +60,7 @@ export default function Contact() {
 
               <div className="overflow-hidden rounded-xl border border-black/5 shadow-premium">
                 <iframe
-                  title="Location of Maa Kamakhya Trader's, Bettiah"
+                  title="Location of M/S Maa Kamakhya Trader's, Bettiah"
                   src={mapSrc}
                   className="h-64 w-full"
                   loading="lazy"

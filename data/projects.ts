@@ -43,9 +43,9 @@ export const PROJECTS: Project[] = [
     clientShort: "BSEIDC, Patna",
     status: "Ongoing",
     progress: 54,
-    cover: "/images/projects/sitaram-exterior.jpg",
+    cover: "/images/projects/raghubir-exterior.png",
     gallery: [
-      "/images/projects/sitaram-exterior.jpg",
+      "/images/projects/raghubir-exterior.png",
       "/images/gallery/corridor-upper.jpg",
       "/images/gallery/classroom-fresh.jpg",
       "/images/projects/science-lab.jpg",

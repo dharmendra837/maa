@@ -1,7 +1,14 @@
 "use client";
+import { useEffect, useState } from "react";
 import Image from "next/image";
+import { AnimatePresence, motion } from "framer-motion";
 import { Check } from "lucide-react";
 import Reveal from "./Reveal";
+
+const ABOUT_IMAGES = [
+  { src: "/images/gallery/classroom-repaint.jpg", alt: "Renovated government school classroom" },
+  { src: "/images/gallery/group-photo.jpg", alt: "M/S Maa Kamakhya Trader's team on site" },
+];
 
 const SPECIALITIES = [
   "Government School Repair",
@@ -22,20 +29,40 @@ const TIMELINE = [
 ];
 
 export default function About() {
+  const [active, setActive] = useState(0);
+
+  useEffect(() => {
+    const id = setInterval(() => {
+      setActive((i) => (i + 1) % ABOUT_IMAGES.length);
+    }, 4500);
+    return () => clearInterval(id);
+  }, []);
+
   return (
     <section id="about" className="py-20 md:py-28">
       <div className="container-x grid gap-12 lg:grid-cols-2 lg:items-center">
         <Reveal>
           <div className="relative">
-            <div className="overflow-hidden rounded-xl shadow-premium-lg">
-              <Image
-                src="/images/gallery/classroom-repaint.jpg"
-                alt="Renovated government school classroom"
-                width={1280}
-                height={960}
-                sizes="(max-width:1024px) 100vw, 50vw"
-                className="h-full w-full object-cover"
-              />
+            <div className="relative aspect-[4/3] overflow-hidden rounded-xl shadow-premium-lg">
+              <AnimatePresence initial={false}>
+                <motion.div
+                  key={ABOUT_IMAGES[active].src}
+                  initial={{ opacity: 0 }}
+                  animate={{ opacity: 1 }}
+                  exit={{ opacity: 0 }}
+                  transition={{ duration: 0.8, ease: "easeInOut" }}
+                  className="absolute inset-0"
+                >
+                  <Image
+                    src={ABOUT_IMAGES[active].src}
+                    alt={ABOUT_IMAGES[active].alt}
+                    fill
+                    sizes="(max-width:1024px) 100vw, 50vw"
+                    className="object-cover"
+                    priority={active === 0}
+                  />
+                </motion.div>
+              </AnimatePresence>
             </div>
             <div className="absolute -bottom-6 -right-4 hidden rounded-xl bg-navy px-6 py-5 text-white shadow-premium-lg sm:block">
               <p className="font-display text-3xl font-bold text-gold-light">Lauriya</p>

@@ -1,6 +1,6 @@
 export const COMPANY = {
   name: "M/S Maa Kamakhya Trader's",
-  shortName: "Maa Kamakhya Trader's",
+  shortName: "M/S Maa Kamakhya Trader's",
   tagline: "Government Empanelled Civil Contractor",
   services: "Repair • Renovation • Maintenance • Civil Construction • Tiles Installation",
   phone: "+91 6206311482",
@@ -16,7 +16,7 @@ export const COMPANY = {
     country: "IN",
   },
   social: {
-    instagram: "https://instagram.com",
+    instagram: "https://www.instagram.com/maakamakhyatradersofficial",
     facebook: "https://facebook.com",
   },
   siteUrl: "https://maakamakhyatraders.in",

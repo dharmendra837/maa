@@ -37,7 +37,7 @@ export default function Navbar() {
           <Image src="/logo/logo.svg" alt="" width={44} height={44} className="h-10 w-10 md:h-11 md:w-11" priority />
           <span className="flex flex-col leading-tight">
             <span className={`font-display text-base font-bold md:text-lg ${solid ? "text-navy" : "text-white"}`}>
-              Maa Kamakhya Trader&apos;s
+              M/S Maa Kamakhya Trader&apos;s
             </span>
             <span className={`text-[10px] font-medium uppercase tracking-[0.15em] ${solid ? "text-gold-dark" : "text-gold-light"}`}>
               Civil Contractor

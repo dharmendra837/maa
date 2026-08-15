@@ -38,7 +38,7 @@ export default function Hero() {
         >
           <Image
             src={s}
-            alt={idx === 0 ? "Government school renovation site by Maa Kamakhya Trader's" : ""}
+            alt={idx === 0 ? "Government school renovation site by M/S Maa Kamakhya Trader's" : ""}
             fill
             priority={idx === 0}
             sizes="100vw"
